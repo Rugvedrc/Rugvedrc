@@ -24,7 +24,7 @@
 |---|---|---|
 | **[AI SRE Agentic Platform](https://github.com/Rugvedrc/ai-sre-agentic-platform)** | Multi-agent incident diagnosis and human-approved remediation | LangGraph, Azure, OpenAI |
 | **[FresherPilot](https://github.com/Rugvedrc/fresherpilot)** | AI job alerts and application help for Indian freshers | FastAPI, Cloudflare Workers, LLMs |
-| **[ResuGenie](https://github.com/Rugvedrc/RESU-Genie-AWS)** | Resume parsing, scoring, JD matching and RAG chat | Amazon Bedrock, OpenSearch, ECS |
+| **[ResuGenie](https://github.com/Rugvedrc/RESU-Genie-AWS)** | Resume parsing, scoring, JD matching and RAG chat | Qdrant, Amazon Nova (Bedrock), ECS |
 | **[Pneumonia Detection](https://github.com/Rugvedrc/AI-Powered-Pneumonia-Detection-System)** | Explainable chest X-ray classification: **97.18% accuracy, 99.75% ROC-AUC** ([demo](https://huggingface.co/spaces/rugvedrc/ai-powered-pneumonia-detection-system)) | TensorFlow, DenseNet121, Grad-CAM |
 | **[JARVIS 2.0](https://github.com/Rugvedrc/JARVIS-2.0)** | Multi-agent system with tools and cross-run memory | Python, FastAPI, NVIDIA API |
 | **[integration-smoke-test](https://github.com/Rugvedrc/integration-smoke-test)** | One-call API health checks for CI/CD | Python, PyPI |
