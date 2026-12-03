@@ -1,4 +1,4 @@
-# Rugved Rajesh Chandekar: AI/ML and Backend Engineer
+# Rugved Chandekar: AI/ML and Backend Engineer
 
 **I build RAG pipelines, agentic AI systems and Python backends.** I'm based in Bengaluru, India, a 2026 B.E. Information Technology graduate, co-author of an IEEE paper, and **open to full-time AI/ML, GenAI and Python backend roles** (open to relocate).
 
@@ -11,7 +11,7 @@
 
 | | |
 |---|---|
-| **Name** | Rugved Rajesh Chandekar (Rugved Chandekar, @Rugvedrc) |
+| **Name** | Rugved Chandekar (Rugvedrc) |
 | **Focus** | RAG, LLM applications, multi-agent systems, FastAPI, AWS, Azure |
 | **Location** | Bengaluru, Karnataka, India; from Chhatrapati Sambhajinagar, Maharashtra |
 | **Education** | B.E. IT, Government College of Engineering, Aurangabad (2022 to 2026) |
@@ -56,7 +56,7 @@
 
 ### Who is Rugved Chandekar?
 
-Rugved Rajesh Chandekar is an AI/ML and backend engineer in Bengaluru, India, who builds RAG pipelines, agentic AI systems and Python backends.
+Rugved Chandekar is an AI/ML and backend engineer in Bengaluru, India, who builds RAG pipelines, agentic AI systems and Python backends.
 
 ### Is Rugved available for hire?
 
