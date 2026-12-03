@@ -25,7 +25,7 @@
 | **[AI SRE Agentic Platform](https://github.com/Rugvedrc/ai-sre-agentic-platform)** | Multi-agent incident diagnosis and human-approved remediation | LangGraph, Azure, OpenAI |
 | **[FresherPilot](https://github.com/Rugvedrc/fresherpilot)** | AI job alerts and application help for Indian freshers | FastAPI, Cloudflare Workers, LLMs |
 | **[ResuGenie](https://github.com/Rugvedrc/RESU-Genie-AWS)** | Resume parsing, scoring, JD matching and RAG chat | Amazon Bedrock, OpenSearch, ECS |
-| **[Pneumonia Detection](https://github.com/Rugvedrc/AI-Powered-Pneumonia-Detection-System)** | Explainable chest X-ray classification ([demo](https://huggingface.co/spaces/rugvedrc/ai-powered-pneumonia-detection-system)) | TensorFlow, DenseNet121, Grad-CAM |
+| **[Pneumonia Detection](https://github.com/Rugvedrc/AI-Powered-Pneumonia-Detection-System)** | Explainable chest X-ray classification: **97.18% accuracy, 99.75% ROC-AUC** ([demo](https://huggingface.co/spaces/rugvedrc/ai-powered-pneumonia-detection-system)) | TensorFlow, DenseNet121, Grad-CAM |
 | **[JARVIS 2.0](https://github.com/Rugvedrc/JARVIS-2.0)** | Multi-agent system with tools and cross-run memory | Python, FastAPI, NVIDIA API |
 | **[integration-smoke-test](https://github.com/Rugvedrc/integration-smoke-test)** | One-call API health checks for CI/CD | Python, PyPI |
 
@@ -46,7 +46,7 @@
 
 ## Research and recognition
 
-- A. W. Bhade, **R. R. Chandekar** and D. M. Deshmukh, *Uncertainty-Aware Attention Mechanism for Pneumonia Detection Using Chest X-Rays*, IEEE AIC 2026, pp. 1010 to 1015. [DOI](https://doi.org/10.1109/AIC70896.2026.11717041) · [IEEE Xplore](https://ieeexplore.ieee.org/document/11717041)
+- A. W. Bhade, **R. R. Chandekar** and D. M. Deshmukh, *Uncertainty-Aware Attention Mechanism for Pneumonia Detection Using Chest X-Rays*, 2026 IEEE 5th World Conference on Applied Intelligence and Computing (AIC), pp. 1010 to 1015. [DOI](https://doi.org/10.1109/AIC70896.2026.11717041) · [IEEE Xplore](https://ieeexplore.ieee.org/document/11717041)
 - CCAT 2026 All India Rank 308
 - Six Anthropic certifications (Claude API, MCP, subagents)
 - First place, college hackathon (LLM resume parser)
