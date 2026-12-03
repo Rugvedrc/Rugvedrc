@@ -1,6 +1,6 @@
 # Rugved Chandekar: AI/ML and Backend Engineer
 
-**I build RAG pipelines, agentic AI systems and Python backends.** I'm based in Bengaluru, India, a 2026 B.E. Information Technology graduate, co-author of an IEEE paper, and **open to full-time AI/ML, GenAI and Python backend roles** (open to relocate).
+**I build RAG pipelines, agentic AI systems and Python backends.** I'm based in Pune, India, a 2026 B.E. Information Technology graduate, co-author of an IEEE paper, and **open to full-time AI/ML, GenAI and Python backend roles** (open to relocate).
 
 [![Website](https://img.shields.io/badge/Website-rugved.me-0A66C2?style=for-the-badge)](https://rugved.me/)
 [![Resume](https://img.shields.io/badge/Resume-view-2ea44f?style=for-the-badge)](https://rugved.me/resume/)
@@ -13,7 +13,7 @@
 |---|---|
 | **Name** | Rugved Chandekar (Rugvedrc) |
 | **Focus** | RAG, LLM applications, multi-agent systems, FastAPI, AWS, Azure |
-| **Location** | Bengaluru, Karnataka, India; from Chhatrapati Sambhajinagar, Maharashtra |
+| **Location** | Pune, Maharashtra, India; from Chhatrapati Sambhajinagar, Maharashtra |
 | **Education** | B.E. IT, Government College of Engineering, Aurangabad (2022 to 2026) |
 | **Research** | [IEEE AIC 2026 paper](https://doi.org/10.1109/AIC70896.2026.11717041) on pneumonia detection |
 | **Open source** | [integration-smoke-test](https://pypi.org/project/integration-smoke-test/) on PyPI |
@@ -56,7 +56,7 @@
 
 ### Who is Rugved Chandekar?
 
-Rugved Chandekar is an AI/ML and backend engineer in Bengaluru, India, who builds RAG pipelines, agentic AI systems and Python backends.
+Rugved Chandekar is an AI/ML and backend engineer in Pune, India, who builds RAG pipelines, agentic AI systems and Python backends.
 
 ### Is Rugved available for hire?
 
